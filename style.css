@@ -1,0 +1,358 @@
+/* ===== General Styles ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  background-color: #f9f9f9;
+  -webkit-tap-highlight-color: transparent; /* remove mobile tap highlight */
+}
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  outline: none;
+  user-select: none; /* prevent link highlight */
+}
+
+button {
+  cursor: pointer;
+  transition: transform 0.3s;
+  outline: none; /* remove focus highlight */
+  -webkit-tap-highlight-color: transparent; /* remove mobile tap highlight */
+  user-select: none; /* prevent text/icon selection */
+  border: none; /* remove default button border */
+  background-clip: padding-box; /* prevent border highlight */
+}
+
+/* ===== Header ===== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand img {
+  height: 50px;
+}
+
+.primary a {
+  margin-right: 20px;
+  font-weight: bold;
+  color: #0056b3;
+  user-select: none; /* prevent highlight */
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  position: relative;
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.hero-bg-video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  opacity: 0.6;
+}
+
+.hero-text, .hero-image {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-text {
+  text-align: center;
+  max-width: 500px;
+  flex: 1;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #001F5C;
+}
+
+.hero-text p.lead {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #001F5C;
+}
+
+.ctas button {
+  margin: 10px 5px;
+  padding: 10px 20px;
+  background-color: #0056b3;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+}
+
+.ctas button:hover {
+  background-color: #003d80;
+  transform: scale(1.05);
+}
+
+/* Hero image */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ===== Fade-in animation ===== */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+
+/* ===== Bottles Section ===== */
+#bottles {
+  padding: 40px 20px;
+}
+
+#bottles h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 30px;
+}
+
+.samples {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.sample {
+  flex: 1 1 200px;
+  text-align: center;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  user-select: none; /* prevent highlight of sample container */
+}
+
+.sample:hover {
+  transform: scale(1.05);
+}
+
+.sample img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  user-select: none; /* prevent image highlight */
+}
+
+/* Buttons inside samples and icons */
+.sample button,
+.sample button:focus,
+.sample button:hover,
+.sample button:active {
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: none;
+  user-select: none; /* prevent highlight of icons or emojis */
+  border: none; /* remove any border */
+}
+
+/* Shop Now button */
+.shop-now {
+  background-color: #7FDBFF;
+  color: white;
+  width: calc(100% - 2in);
+  margin: 10px auto 0 auto;
+  border: none; /* remove border */
+}
+
+.shop-now:hover {
+  background-color: #39C0FF;
+  transform: scale(1.05);
+}
+
+/* Explore More button */
+.explore-more {
+  background-color: #e8cf94;
+  color: white;
+  width: 4cm;
+  margin: 10px auto 0 auto;
+  border: none; /* remove border */
+}
+
+.explore-more:hover {
+  background-color: #cc8400;
+  transform: scale(1.05);
+}
+
+/* ===== Feedback Section ===== */
+#feedback {
+  padding: 40px 20px;
+  background-color: #e6f7ff;
+  text-align: center;
+}
+
+.feedback-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  user-select: none; /* prevent text/icon selection */
+}
+
+.past-feedback {
+  flex: 1 1 300px;
+}
+
+.feedback {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.feedback p {
+  font-style: italic;
+}
+
+.feedback strong {
+  display: block;
+  margin-top: 10px;
+  color: #001F5C;
+}
+
+.feedback-form {
+  flex: 1 1 300px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.feedback-form input,
+.feedback-form textarea,
+.feedback-form select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 100%;
+}
+
+.feedback-form button {
+  padding: 12px;
+  background-color: #0056b3;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.feedback-form button:hover {
+  background-color: #003d80;
+  transform: scale(1.05);
+}
+
+/* ===== Footer ===== */
+.sitefoot {
+  text-align: center;
+  padding: 20px;
+  background-color: #DAF0F7;
+  color: #003366;
+}
+
+.sitefoot a {
+  color: #003366;
+  margin: 0 5px;
+  outline: none;
+  user-select: none; /* prevent icon highlight */
+}
+
+.help-section {
+  color: #003366;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.help-section a {
+  color: #0056b3;
+  text-decoration: none;
+}
+
+/* ===== Scrollbar Styling for feedback (optional) ===== */
+.feedback-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.feedback-scroll::-webkit-scrollbar-thumb {
+  background-color: #0056b3;
+  border-radius: 4px;
+}
+
+.feedback-scroll::-webkit-scrollbar-track {
+  background-color: #e6f7ff;
+}
+
+/* Remove focus/active border for all buttons, including shop/explore */
+button:focus,
+button:active,
+.shop-now:focus,
+.shop-now:active,
+.explore-more:focus,
+.explore-more:active {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Remove border from any icon inside buttons */
+.shop-now i,
+.explore-more i,
+.shop-now img,
+.explore-more img {
+    border: none !important;
+}

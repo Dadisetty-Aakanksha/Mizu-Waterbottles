@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mizu Waterbottles</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Cerilleta -->
+  <link href="https://fonts.googleapis.com/css2?family=Cerilleta&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logoMark">
+      <img src="logo.png.png"> 
+    </div>
+    <div>
+      <h1>Mizu Waterbottles</h1>
+      <p>Carry style, refill life</p>
+    </div>
+  </div>
+  <nav class="primary">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#bottles">Bottles</a>
+    <span class="cart" id="cart">🛒</span>
+  </nav>
+  <button class="hamburger">☰</button>
+</header>
+
+<main id="home">
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline preload="auto" class="hero-bg-video">
+      <source src="myvideo2.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="hero-container">
+      <!-- Hero Text -->
+      <div class="hero-text">
+        <h1 class="fade-in">Mizu Waterbottles</h1>
+        <p class="lead fade-in">Carry style, refill life — find your perfect bottle</p>
+        <p class="fade-in">At Mizu, we help you choose between steel, normal, copper, and sipper bottles — curated for style, durability, and health.</p>
+        <div class="ctas fade-in">
+          <button onclick="scrollToSection('bottles')" class="shop-btn">Explore Bottles</button>
+          <button onclick="scrollToSection('features')" class="shop-btn">Why Mizu?</button>
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="hero-image">
+        <img src="hero-bottle.jpg.jpg" alt="Hero Bottle">
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottles Section -->
+  <section id="bottles">
+    <h2>Our Bottle Categories</h2>
+
+    <!-- Steel Bottles -->
+    <h3>Steel Bottles</h3>
+    <div class="samples">
+      <div class="sample">
+        <img src="steel1.jpg.jpg" alt="Steel 1">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+      <div class="sample">
+        <img src="steel2.jpg.jpg" alt="Steel 2">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+      <div class="sample">
+        <img src="steel3.jpg.jpg" alt="Steel 3">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+    </div>
+    <div style="text-align:center; margin: 15px 0;">
+      <button class="explore-more">🔍 Explore More</button>
+    </div>
+
+    <!-- Normal Bottles -->
+    <h3>Normal Bottles</h3>
+    <div class="samples">
+      <div class="sample">
+        <img src="normal1.jpg.jpg" alt="Normal 1">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+      <div class="sample">
+        <img src="normal2.jpg.jpg" alt="Normal 2">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+      <div class="sample">
+        <img src="normal3.jpg.jpg" alt="Normal 3">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+    </div>
+    <div style="text-align:center; margin: 15px 0;">
+      <button class="explore-more">🔍 Explore More</button>
+    </div>
+
+    <!-- Copper Bottles -->
+    <h3>Copper Bottles</h3>
+    <div class="samples">
+      <div class="sample">
+        <img src="copper1.jpg.jpg" alt="Copper 1">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+      <div class="sample">
+        <img src="copper2.jpg.jpg" alt="Copper 2">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+      <div class="sample">
+        <img src="copper3.jpg.jpg" alt="Copper 3">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+      </div>
+    </div>
+    <div style="text-align:center; margin: 15px 0;">
+      <button class="explore-more">🔍 Explore More</button>
+    </div>
+
+    <!-- Other Bottles -->
+    <h3>Other Bottles</h3>
+    <div class="samples">
+      <div class="sample">
+        <p>🔥 Thermal Bottle</p>
+        <img src="thermal.png" alt="Thermal Bottle">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+        <button class="explore-more">🔍 Explore More</button>
+      </div>
+      <div class="sample">
+        <p>🎒 Travel Bottle</p>
+        <img src="travel3.png" alt="Travel Bottle">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+        <button class="explore-more">🔍 Explore More</button>
+      </div>
+      <div class="sample">
+        <p>💪 Gym Bottle</p>
+        <img src="sports4.png" alt="Gym Bottle">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+        <button class="explore-more">🔍 Explore More</button>
+      </div>
+      <div class="sample">
+        <p>🥤 Sipper Bottle</p>
+        <img src="sipper.png" alt="Sipper Bottle">
+        <button class="shop-now" onclick="animateCart(this)">🛒 Shop Now</button>
+        <button class="explore-more">🔍 Explore More</button>
+      </div>
+    </div>
+  </section>
+
+
+
+
+</main>
+
+<!-- Footer -->
+<footer class="sitefoot" id="contact">
+  <p>© 2025 Mizu Waterbottles — All rights reserved.</p>
+  <a href="#"><i class="fab fa-instagram"></i></a>
+  <a href="#"><i class="fab fa-facebook"></i></a>
+  <a href="#"><i class="fab fa-twitter"></i></a>
+  
+  <div class="help-section">
+    <strong>Help:</strong><br>
+    Email Address: <a href="mailto:MizuWaterbottles@gmail.com">MizuWaterbottles@gmail.com</a><br>
+    Phone: <a href="tel:34567224356">34567224356</a>
+  </div>
+</footer>
+
+<script>
+  // Scroll to section
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Add-to-cart animation
+  function animateCart(btn) {
+    const cart = document.getElementById('cart');
+    const img = btn.parentElement.querySelector('img');
+    const imgClone = img.cloneNode(true);
+    const rect = img.getBoundingClientRect();
+    imgClone.style.position = 'fixed';
+    imgClone.style.left = rect.left + 'px';
+    imgClone.style.top = rect.top + 'px';
+    imgClone.style.width = rect.width + 'px';
+    imgClone.style.transition = 'all 1s ease-in-out';
+    document.body.appendChild(imgClone);
+    setTimeout(() => {
+      imgClone.style.left = cart.getBoundingClientRect().left + 'px';
+      imgClone.style.top = cart.getBoundingClientRect().top + 'px';
+      imgClone.style.width = '20px';
+      imgClone.style.opacity = '0';
+    }, 50);
+    setTimeout(() => imgClone.remove(), 1050);
+  }
+
+  // Testimonials carousel
+  const testimonials = document.querySelectorAll('.testimonial');
+  let currentTestimonial = 0;
+  setInterval(() => {
+    testimonials[currentTestimonial].classList.remove('active');
+    currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+    testimonials[currentTestimonial].classList.add('active');
+  }, 4000);
+</script>
+
+</body>
+</html>
